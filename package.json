@@ -1,0 +1,16 @@
+{
+  "name": "lukflix-tizenbrew",
+  "version": "1.0.0",
+  "description": "Lukflix för Samsung TV. Kräver ett befintligt konto.",
+  "packageType": "app",
+  "appName": "Lukflix",
+  "appPath": "index.html",
+  "keys": [
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaRewind",
+    "MediaFastForward",
+    "MediaPlayPause"
+  ]
+}
